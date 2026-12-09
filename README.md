@@ -8,18 +8,18 @@
 
 ---
 
-### 🙋 About Me
+### About Me
 
 I'm an IT student at the Industrial University of Ho Chi Minh City (IUH) who enjoys turning ideas into complete, working products — from the database and API to the screens people actually use.
 
-- 🔭 Currently building **[FlashCard](https://github.com/sadnessFoxy/FlashCard)**, an AI study assistant that answers questions from your own course materials with page citations (FastAPI, React Native, PostgreSQL + pgvector, Gemini).
-- 🌱 Learning more about **RAG systems, mobile development with React Native**, and running apps with **Docker**.
-- 👯 Enjoy team projects: e-commerce sites, a restaurant booking system, and more.
-- ⚡ Fun fact: I also brought an old AR Tetris game up to **Unity 6** with a cloud leaderboard.
+- An AI study assistant that answers questions from your own course materials with page citations (FastAPI, React Native, PostgreSQL + pgvector, Gemini).
+- Learning more about **RAG systems, mobile development with React Native**, and running apps with **Docker**.
+- Enjoy team projects: e-commerce sites, a restaurant booking system, and more.
+  
 
 ---
 
-### 🛠️ Tech Stack & Tools
+### Tech Stack & Tools
 
 <p align="left">
   <a href="https://skillicons.dev">
@@ -51,7 +51,7 @@ I'm an IT student at the Industrial University of Ho Chi Minh City (IUH) who enj
 
 ---
 
-### 📊 GitHub Analytics
+### GitHub Analytics
 
 <div align="center">
   <img height="170em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sadnessFoxy&theme=radical" />
@@ -64,7 +64,7 @@ I'm an IT student at the Industrial University of Ho Chi Minh City (IUH) who enj
 
 ---
 
-### 📌 Featured Projects
+### Featured Projects
 
 | Project | Description | Tech |
 | :--- | :--- | :--- |
@@ -76,7 +76,7 @@ I'm an IT student at the Industrial University of Ho Chi Minh City (IUH) who enj
 | **[Convenience Store Manager](https://github.com/sadnessFoxy/Quan-Ly-Ban-Hang-_-Java)** | Desktop sales management app: products, invoices, customers, suppliers, promotions and reports. | `Java` `SQL Server` `JDBC` |
 
 <details>
-<summary>📚 Learning repositories</summary>
+<summary>Learning repositories</summary>
 
 - **[Learning_ReactNative](https://github.com/sadnessFoxy/Learning_ReactNative)**: weekly React Native + TypeScript exercises (navigation, bookstore, movie app).
 - **[Application_Develop_Interface](https://github.com/sadnessFoxy/Application_Develop_Interface)**: React labs, from components to global state.
@@ -88,7 +88,6 @@ I'm an IT student at the Industrial University of Ho Chi Minh City (IUH) who enj
 ---
 
 <div align="center">
-
-⭐ Thanks for visiting! Feel free to explore my repositories.
+    Thanks for visiting! Feel free to explore my repositories.
 
 </div>
