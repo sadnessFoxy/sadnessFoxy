@@ -2,7 +2,7 @@
 
 # Hi there, I'm Khoa 👋
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FF007F&center=true&vCenter=true&width=600&lines=Software+Developer;Python+%7C+Java+%7C+TypeScript;Building+full-stack+and+AI-powered+apps;Always+learning+new+technologies" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FF007F&center=true&vCenter=true&width=600&lines=Software+Developer;Python+%7C+Java+%7C+TypeScript+%7C+ReactNative;Building+full-stack+and+AI-powered+apps;Love+to+learning+new+technologies" alt="Typing SVG" />
 
 </div>
 
